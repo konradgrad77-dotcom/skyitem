@@ -1,0 +1,19 @@
+# SkySystem - ustawienia
+prefix: '&d&lSkySystem &8» '
+gui:
+  title: '&8SkySystem'
+  rows: 5
+kostiumy:
+  # Przykladowe wpisy. System kostiumow w tej wersji jest szkieletem GUI.
+  przykladowy:
+    nazwa: '&dKostium przykladowy'
+    material: DIAMOND_CHESTPLATE
+szaman:
+  koszt-kamienia: 10
+  perk-min: 1
+  perk-max: 5
+  max-perk: 70
+sety:
+  przykladowy:
+    nazwa: '&bSet przykladowy'
+    poziom: 11

@@ -1,0 +1,20 @@
+name: SkySystem
+version: 1.0.0
+main: pl.skysystem.SkySystem
+api-version: '1.21'
+author: SkySystem
+description: Niezalezny system panelu, kostiumow, itemow eventowych, setow i szamana.
+commands:
+  apanel:
+    description: Panel administracyjny SkySystem
+    permission: skysystem.admin
+  kostium:
+    description: Otwiera szafe kostiumow
+  akostium:
+    description: Administracja kostiumami
+    permission: skysystem.admin
+  szaman:
+    description: Panel szamana
+permissions:
+  skysystem.admin:
+    default: op
